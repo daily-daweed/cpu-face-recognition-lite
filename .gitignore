@@ -1,0 +1,23 @@
+# Python environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Personal gallery images & generated local FAISS database
+gallery/*
+!gallery/.gitkeep
+database/*
+!database/.gitkeep
+
+# Local archived gRPC/Protobuf files (not part of the lightweight educational repo)
+proto_grpc/
+*_pb2.py
+*_pb2_grpc.py
+*.proto
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
